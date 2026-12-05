@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>privacy - noni</title>
 <meta name="description" content="noni privacy policy: no data collected, your chats stay on your device.">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <link rel="icon" href="/assets/favicon-32.png?v=7" sizes="32x32" type="image/png">
 <link rel="icon" href="/assets/favicon.svg?v=7" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=7">
@@ -22,10 +22,24 @@
                 <img src="/assets/logo.svg" alt="noni" width="589" height="234">
             </picture>
         </a>
-        <nav>
+        <nav class="links" aria-label="primary">
+            <a href="/#how">how it works</a>
+            <a href="/#modes">modes</a>
+            <a href="/#privacy">privacy</a>
+            <a href="/#models">models</a>
             <a href="/support/">support</a>
-            <a href="/privacy/">privacy</a>
         </nav>
+        <a class="pill" href="https://apps.apple.com/app/noni-ai-assistant/id6788587285">download</a>
+        <details class="menu">
+            <summary aria-label="menu"><span></span></summary>
+            <nav class="sheet" aria-label="menu">
+                <a href="/#how">how it works</a>
+                <a href="/#modes">modes</a>
+                <a href="/#privacy">privacy</a>
+                <a href="/#models">models</a>
+                <a href="/support/">support</a>
+            </nav>
+        </details>
     </div>
 </header>
 
@@ -142,11 +156,46 @@
 </main>
 
 <footer class="site">
-    <hr class="hairline">
     <div class="container">
-        <span>© 2026 noni</span>
-        <a href="/support/">support</a>
-        <a href="/privacy/">privacy</a>
+        <div class="columns">
+            <div class="brand">
+                <a class="wordmark" href="/">
+                    <picture>
+                        <source srcset="/assets/logo-white.svg" media="(prefers-color-scheme: dark)">
+                        <img src="/assets/logo.svg" alt="noni" width="589" height="234">
+                    </picture>
+                </a>
+                <p>Private AI that runs on your device.</p>
+            </div>
+            <div>
+                <h4>product</h4>
+                <ul>
+                    <li><a href="/#how">how it works</a></li>
+                    <li><a href="/#modes">modes</a></li>
+                    <li><a href="/#models">models</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>help</h4>
+                <ul>
+                    <li><a href="/support/">support</a></li>
+                    <li><a href="/privacy/">privacy policy</a></li>
+                    <li><a href="mailto:support@noni.farm">support@noni.farm</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>get the app</h4>
+                <ul>
+                    <li><a href="https://apps.apple.com/app/noni-ai-assistant/id6788587285">App Store</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="legal">
+            <p>© 2026 noni</p>
+            <p>Built with Llama. Qwen models are Apache-2.0 by Alibaba Cloud;
+            Gemma is provided under Google's Gemma Terms of Use; inference
+            runs on Apple's open-source MLX.</p>
+        </div>
     </div>
 </footer>
 

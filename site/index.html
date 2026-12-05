@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>noni</title>
+<title>noni — private AI that runs on your device</title>
 <meta name="description" content="noni is a chat app that runs small open AI models on your device. No account, no tracking, and it works offline.">
-<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://noni.farm/">
+<meta property="og:title" content="noni — private AI that runs on your device">
+<meta property="og:description" content="Several small open AI models, working together on your device. No account, no tracking, and it works offline.">
+<link rel="canonical" href="https://noni.farm/">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <link rel="icon" href="/assets/favicon-32.png?v=7" sizes="32x32" type="image/png">
 <link rel="icon" href="/assets/favicon.svg?v=7" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=7">
@@ -22,86 +27,407 @@
                 <img src="/assets/logo.svg" alt="noni" width="589" height="234">
             </picture>
         </a>
-        <nav>
+        <nav class="links" aria-label="primary">
+            <a href="#how">how it works</a>
+            <a href="#modes">modes</a>
+            <a href="#privacy">privacy</a>
+            <a href="#models">models</a>
             <a href="/support/">support</a>
-            <a href="/privacy/">privacy</a>
         </nav>
+        <a class="pill" href="https://apps.apple.com/app/noni-ai-assistant/id6788587285">download</a>
+        <details class="menu">
+            <summary aria-label="menu"><span></span></summary>
+            <nav class="sheet" aria-label="menu">
+                <a href="#how">how it works</a>
+                <a href="#modes">modes</a>
+                <a href="#privacy">privacy</a>
+                <a href="#models">models</a>
+                <a href="/support/">support</a>
+            </nav>
+        </details>
     </div>
 </header>
 
 <main>
     <div class="container">
+
         <section class="hero">
-            <span class="wordmark">
+            <div class="copy">
+                <h1>private AI that runs on your device.</h1>
+                <p class="lede">noni is a chat app where several small open
+                models work together, right on your iPhone. No account, no
+                tracking, and it works offline.</p>
+                <div class="actions">
+                    <a class="app-store-badge" href="https://apps.apple.com/app/noni-ai-assistant/id6788587285" aria-label="Download noni on the App Store">
+                        <picture>
+                            <source srcset="/assets/app-store-badge-white.svg" media="(prefers-color-scheme: dark)">
+                            <img src="/assets/app-store-badge-black.svg" alt="Download on the App Store" width="150" height="50">
+                        </picture>
+                    </a>
+                    <a class="arrow-link" href="#how">see how it works</a>
+                </div>
+                <p class="fine">free · requires iOS 17 or later</p>
+            </div>
+            <div class="stage">
+                <figure class="phone">
+                    <picture>
+                        <source srcset="/assets/shots/general-dark.png" media="(prefers-color-scheme: dark)">
+                        <img src="/assets/shots/general-light.png" width="1206" height="2622"
+                             alt="noni answering “plan a relaxed saturday in seoul” with a morning, afternoon and evening plan">
+                    </picture>
+                </figure>
+            </div>
+        </section>
+
+        <section aria-label="at a glance">
+            <ul class="facts reveal">
+                <li><strong>0</strong><span>data collected. no account, no analytics.</span></li>
+                <li><strong>6</strong><span>free, open models to choose from.</span></li>
+                <li><strong>1.1&nbsp;GB</strong><span>starter pack, downloaded once.</span></li>
+                <li><strong>offline</strong><span>works in airplane mode.</span></li>
+            </ul>
+        </section>
+
+        <section id="how">
+            <div class="section-head reveal">
+                <p class="eyebrow">how it works</p>
+                <h2>one chat, several models.</h2>
+                <p class="lede">Instead of one giant model in the cloud, noni
+                runs a small team of models on your device and sends each
+                message to the one that suits it.</p>
+            </div>
+            <ol class="steps">
+                <li class="reveal">
+                    <h3>you ask</h3>
+                    <p>Type a question the way you would in any chat app.</p>
+                    <div class="visual">
+                        <span class="bubble">write a swift function that checks if a word is a palindrome</span>
+                    </div>
+                </li>
+                <li class="reveal">
+                    <h3>a router reads it</h3>
+                    <p>A tiny 0.6B model sorts the request in a fraction of a
+                    second: general, coding, writing or translation.</p>
+                    <div class="visual">
+                        <span class="chip">qwen3 0.6b</span>
+                        <span class="chip-arrow" aria-hidden="true">→</span>
+                        <span class="chip on">coding</span>
+                    </div>
+                </li>
+                <li class="reveal">
+                    <h3>a specialist answers</h3>
+                    <p>The model that suits it best replies, streaming as it
+                    writes. If it isn't downloaded yet, the general model
+                    steps in.</p>
+                    <div class="visual">
+                        <span class="chip">general</span>
+                        <span class="chip on">qwen2.5 coder 1.5b</span>
+                        <span class="chip">writing</span>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="modes">
+            <div class="section-head reveal">
+                <p class="eyebrow">modes</p>
+                <h2>four ways to answer.</h2>
+                <p class="lede">Pick how the next message is answered from
+                the menu under the message field.</p>
+            </div>
+            <ul class="modes">
+                <li class="reveal">
+                    <svg viewBox="0 0 96 48" aria-hidden="true">
+                        <circle cx="8" cy="24" r="5"/>
+                        <path d="M13 24h22M35 24l27-15M35 24h27M35 24l27 15"/>
+                        <circle cx="68" cy="8" r="5"/>
+                        <circle class="solid" cx="68" cy="24" r="5"/>
+                        <circle cx="68" cy="40" r="5"/>
+                    </svg>
+                    <h3>auto</h3>
+                    <p>A tiny router picks the right specialist for each
+                    message.</p>
+                </li>
+                <li class="reveal">
+                    <svg viewBox="0 0 96 48" aria-hidden="true">
+                        <circle cx="8" cy="24" r="5"/>
+                        <path d="M13 24h49"/>
+                        <circle class="solid" cx="68" cy="24" r="5"/>
+                    </svg>
+                    <h3>solo</h3>
+                    <p>Pin one downloaded model and talk to it directly.</p>
+                </li>
+                <li class="reveal">
+                    <svg viewBox="0 0 96 48" aria-hidden="true">
+                        <circle cx="8" cy="24" r="5"/>
+                        <path d="M13 24h20M43 24h20"/>
+                        <circle cx="38" cy="24" r="5"/>
+                        <circle class="solid" cx="68" cy="24" r="5"/>
+                    </svg>
+                    <h3>relay</h3>
+                    <p>One model drafts and another polishes, in pipelines
+                    like <span class="nowrap">draft → polish</span> and <span class="nowrap">answer → tighten</span>.</p>
+                </li>
+                <li class="reveal">
+                    <svg viewBox="0 0 96 48" aria-hidden="true">
+                        <circle cx="8" cy="10" r="5"/>
+                        <circle cx="8" cy="38" r="5"/>
+                        <path d="M13 12l50 10M13 36l50-10"/>
+                        <circle class="solid" cx="68" cy="24" r="5"/>
+                    </svg>
+                    <h3>council</h3>
+                    <p>Two models answer the same question, and a third
+                    merges the best of both.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="app">
+            <div class="section-head reveal">
+                <p class="eyebrow">in the app</p>
+                <h2>everyday questions, code and writing.</h2>
+            </div>
+            <div class="shots">
+                <figure class="reveal">
+                    <div class="phone">
+                        <picture>
+                            <source srcset="/assets/shots/compare-dark.png" media="(prefers-color-scheme: dark)">
+                            <img src="/assets/shots/compare-light.png" width="1206" height="2622" loading="lazy"
+                                 alt="noni answering “should i learn piano or guitar first?” with reasons for each">
+                        </picture>
+                    </div>
+                    <figcaption><strong>everyday questions</strong>Plans, explanations and quick
+                    answers from the general model.</figcaption>
+                </figure>
+                <figure class="reveal">
+                    <div class="phone">
+                        <picture>
+                            <source srcset="/assets/shots/code-dark.png" media="(prefers-color-scheme: dark)">
+                            <img src="/assets/shots/code-light.png" width="1206" height="2622" loading="lazy"
+                                 alt="a swift palindrome function in a copyable code card, answered by the coding model">
+                        </picture>
+                    </div>
+                    <figcaption><strong>code</strong>Formatted replies with code cards
+                    you can copy in one tap.</figcaption>
+                </figure>
+                <figure class="reveal">
+                    <div class="phone">
+                        <picture>
+                            <source srcset="/assets/shots/write-dark.png" media="(prefers-color-scheme: dark)">
+                            <img src="/assets/shots/write-light.png" width="1206" height="2622" loading="lazy"
+                                 alt="a blunt email rewritten to sound friendlier, with a list of what changed">
+                        </picture>
+                    </div>
+                    <figcaption><strong>writing</strong>Rewrites and summaries, with
+                    a note on what changed.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </div>
+
+    <section class="band" id="privacy">
+        <div class="container">
+            <p class="eyebrow reveal">private by design</p>
+            <h2 class="reveal">nothing you type leaves your device.</h2>
+            <ul class="points">
+                <li class="reveal">
+                    <h3>no account</h3>
+                    <p>There's nothing to sign up for and nothing to log
+                    in to.</p>
+                </li>
+                <li class="reveal">
+                    <h3>no analytics</h3>
+                    <p>No tracking and no data collection of any kind.</p>
+                </li>
+                <li class="reveal">
+                    <h3>stored on your device</h3>
+                    <p>Your chats are saved on your device and nowhere
+                    else.</p>
+                </li>
+                <li class="reveal">
+                    <h3>online for one thing</h3>
+                    <p>noni only uses the network to download models from
+                    Hugging&nbsp;Face.</p>
+                </li>
+            </ul>
+            <p class="more reveal"><a class="arrow-link" href="/privacy/">read the privacy policy</a></p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <section id="models">
+            <div class="models-layout">
+                <div>
+                    <div class="section-head reveal">
+                        <p class="eyebrow">models</p>
+                        <h2>download only what you need.</h2>
+                        <p class="lede">Every model is free and open, and
+                        compressed to 4-bit so it stays small and replies
+                        quickly. Delete any of them whenever you like.</p>
+                    </div>
+                    <table class="model-table reveal">
+                        <thead>
+                            <tr><th scope="col">model</th><th scope="col">what it's for</th><th scope="col">size</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">qwen3 0.6b<span class="tag">starter</span></th>
+                                <td class="role">routes your messages, quick chat</td>
+                                <td class="size">350 MB</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">llama 3.2 1b<span class="tag">starter</span></th>
+                                <td class="role">everyday questions</td>
+                                <td class="size">710 MB</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">gemma 3 1b</th>
+                                <td class="role">rewriting and summarizing</td>
+                                <td class="size">770 MB</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">qwen2.5 coder 1.5b</th>
+                                <td class="role">writes and explains code</td>
+                                <td class="size">880 MB</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">qwen3 1.7b</th>
+                                <td class="role">a stronger generalist for newer devices</td>
+                                <td class="size">980 MB</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">llama 3.2 3b</th>
+                                <td class="role">the most capable, needs more memory</td>
+                                <td class="size">1.8 GB</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="models-note reveal">Sizes are approximate. The starter pack is
+                    the first two models, about 1.1&nbsp;GB together. Downloads
+                    keep going in the background and pick up where they left
+                    off.</p>
+                </div>
+                <figure class="phone reveal">
+                    <picture>
+                        <source srcset="/assets/shots/models-dark.png" media="(prefers-color-scheme: dark)">
+                        <img src="/assets/shots/models-light.png" width="1206" height="2622" loading="lazy"
+                             alt="the model library, showing storage used and the models grouped by role">
+                    </picture>
+                </figure>
+            </div>
+        </section>
+
+        <section id="expectations">
+            <p class="eyebrow reveal">honest expectations</p>
+            <p class="statement reveal">Small local models are fast, private
+            and surprisingly capable for everyday questions, quick code and
+            rewrites. <span>They are not cloud giants: expect about 10 to 30
+            tokens per second on recent iPhones, and the occasional mistake.
+            That is the trade for total privacy, zero cost and offline
+            use.</span></p>
+        </section>
+
+        <section id="faq">
+            <div class="section-head reveal">
+                <p class="eyebrow">questions</p>
+                <h2>good to know.</h2>
+            </div>
+            <div class="faq reveal">
+                <details>
+                    <summary>does noni work offline?</summary>
+                    <p>Yes. Once a model is downloaded, everything runs on
+                    your device, even in airplane mode. noni only uses the
+                    network to download models.</p>
+                </details>
+                <details>
+                    <summary>why is the first download about 1.1 GB?</summary>
+                    <p>That's the size of the two models in the starter
+                    pack: qwen3 0.6b (about 350 MB), which routes your
+                    messages, and llama 3.2 1b (about 710 MB), which answers
+                    everyday questions. They download directly from Hugging
+                    Face. Wi-Fi is best.</p>
+                </details>
+                <details>
+                    <summary>why is the first reply slow?</summary>
+                    <p>The first message after you open the app loads the
+                    model into memory, which can take a few seconds. After
+                    that, replies start almost right away.</p>
+                </details>
+                <details>
+                    <summary>how do i delete all my data?</summary>
+                    <p>Swipe to delete a conversation, use "clear all chats"
+                    in settings, or delete the app. All of noni's data is on
+                    your device and there's no copy on a server, so deleting
+                    the app removes everything.</p>
+                </details>
+            </div>
+            <p class="faq-more reveal"><a class="arrow-link" href="/support/">more answers and support</a></p>
+        </section>
+
+        <section class="cta">
+            <span class="wordmark reveal">
                 <picture>
                     <source srcset="/assets/logo-white.svg" media="(prefers-color-scheme: dark)">
                     <img src="/assets/logo.svg" alt="noni" width="589" height="234">
                 </picture>
             </span>
-            <br>
-            <a class="app-store-badge" href="https://apps.apple.com/app/noni-ai-assistant/id6788587285" aria-label="Download noni on the App Store">
+            <p class="lede reveal">A small team of AI models, on your device
+            and nowhere else.</p>
+            <a class="app-store-badge reveal" href="https://apps.apple.com/app/noni-ai-assistant/id6788587285" aria-label="Download noni on the App Store">
                 <picture>
                     <source srcset="/assets/app-store-badge-white.svg" media="(prefers-color-scheme: dark)">
                     <img src="/assets/app-store-badge-black.svg" alt="Download on the App Store" width="150" height="50">
                 </picture>
             </a>
+            <p class="fine">free · requires iOS 17 or later</p>
         </section>
 
-        <hr class="hairline">
-
-        <section>
-            <h2>what is noni?</h2>
-            <p>noni is a chat app that runs small AI models on your device.
-            No account, no tracking, and it works offline.</p>
-        </section>
-
-        <section>
-            <h2>private</h2>
-            <p>There's no account and no analytics. Your chats are saved on
-            your device and nowhere else. noni only goes online to download
-            models from Hugging&nbsp;Face.</p>
-        </section>
-
-        <section>
-            <h2>several models in one chat</h2>
-            <p>A small router model reads your message and passes it to the
-            model that suits it best: general questions, code, or writing. In
-            relay mode one model writes a draft and another polishes it. In
-            council mode two models answer and a third combines their
-            answers.</p>
-        </section>
-
-        <section>
-            <h2>works offline</h2>
-            <p>Once a model is downloaded, noni works in airplane mode. The
-            models are free and open, and compressed to 4-bit so they stay
-            small and reply quickly.</p>
-        </section>
-
-        <figure class="shot">
-            <picture>
-                <source srcset="/assets/screenshot-chat-dark.png" media="(prefers-color-scheme: dark)">
-                <img src="/assets/screenshot-chat-light.png" width="800" height="1739"
-                     alt="a noni chat answering a coding question with a copyable code card">
-            </picture>
-            <figcaption class="caption">the coding model answering a question, offline</figcaption>
-        </figure>
-
-        <section>
-            <p class="secondary">the starter pack is about 1.1&nbsp;GB: qwen3&nbsp;0.6b
-            to route messages and llama&nbsp;3.2&nbsp;1b for everyday questions.
-            you can add gemma&nbsp;3, qwen2.5&nbsp;coder and larger llama models in
-            settings&nbsp;▸&nbsp;models.</p>
-        </section>
     </div>
 </main>
 
 <footer class="site">
-    <hr class="hairline">
     <div class="container">
-        <span>© 2026 noni</span>
-        <a href="/support/">support</a>
-        <a href="/privacy/">privacy</a>
+        <div class="columns">
+            <div class="brand">
+                <a class="wordmark" href="/">
+                    <picture>
+                        <source srcset="/assets/logo-white.svg" media="(prefers-color-scheme: dark)">
+                        <img src="/assets/logo.svg" alt="noni" width="589" height="234">
+                    </picture>
+                </a>
+                <p>Private AI that runs on your device.</p>
+            </div>
+            <div>
+                <h4>product</h4>
+                <ul>
+                    <li><a href="/#how">how it works</a></li>
+                    <li><a href="/#modes">modes</a></li>
+                    <li><a href="/#models">models</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>help</h4>
+                <ul>
+                    <li><a href="/support/">support</a></li>
+                    <li><a href="/privacy/">privacy policy</a></li>
+                    <li><a href="mailto:support@noni.farm">support@noni.farm</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>get the app</h4>
+                <ul>
+                    <li><a href="https://apps.apple.com/app/noni-ai-assistant/id6788587285">App Store</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="legal">
+            <p>© 2026 noni</p>
+            <p>Built with Llama. Qwen models are Apache-2.0 by Alibaba Cloud;
+            Gemma is provided under Google's Gemma Terms of Use; inference
+            runs on Apple's open-source MLX.</p>
+        </div>
     </div>
 </footer>
 
