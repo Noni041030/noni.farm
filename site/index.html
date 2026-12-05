@@ -105,11 +105,13 @@
                     </div>
                 </li>
                 <li class="reveal">
-                    <h3>a router reads it</h3>
-                    <p>A tiny 0.6B model sorts the request in a fraction of a
-                    second: general, coding, writing or translation.</p>
+                    <h3>noni routes it</h3>
+                    <p>The request is sorted first: general, coding, writing
+                    or translation. Clear cases are instant; otherwise the
+                    model already in memory decides, so nothing extra has to
+                    load.</p>
                     <div class="visual">
-                        <span class="chip">qwen3 0.6b</span>
+                        <span class="chip">request</span>
                         <span class="chip-arrow" aria-hidden="true">→</span>
                         <span class="chip on">coding</span>
                     </div>
@@ -145,8 +147,8 @@
                         <circle cx="68" cy="40" r="5"/>
                     </svg>
                     <h3>auto</h3>
-                    <p>A tiny router picks the right specialist for each
-                    message.</p>
+                    <p>Each message is routed to the specialist that suits
+                    it.</p>
                 </li>
                 <li class="reveal">
                     <svg viewBox="0 0 96 48" aria-hidden="true">
@@ -274,7 +276,7 @@
                         <tbody>
                             <tr>
                                 <th scope="row">qwen3 0.6b<span class="tag">starter</span></th>
-                                <td class="role">routes your messages, quick chat</td>
+                                <td class="role">quick chat and routing</td>
                                 <td class="size">350 MB</td>
                             </tr>
                             <tr>
@@ -344,9 +346,9 @@
                 <details>
                     <summary>why is the first download about 1.1 GB?</summary>
                     <p>That's the size of the two models in the starter
-                    pack: qwen3 0.6b (about 350 MB), which routes your
-                    messages, and llama 3.2 1b (about 710 MB), which answers
-                    everyday questions. They download directly from Hugging
+                    pack: qwen3 0.6b (about 350 MB), a small, fast model for
+                    routing and quick chat, and llama 3.2 1b (about 710 MB),
+                    which answers everyday questions. They download directly from Hugging
                     Face. Wi-Fi is best.</p>
                 </details>
                 <details>
